@@ -6,7 +6,7 @@ const navItems = [
 
 const projects = [
   {
-    title: "AI Study Assistant",
+    title: "AI Study Assistants",
     description:
       "A learning helper that summarizes chapters, answers questions, and turns notes into quick revision prompts.",
     stack: ["React", "Python", "OpenAI API"],
@@ -26,7 +26,7 @@ const projects = [
 ];
 
 const contacts = [
-  { label: "Email", value: "shristidey20@gmail.com", href: "mailto:shristidey20@gmail.com" },
+  { label: "Email", value: "shristidey2003@gmail.com", href: "mailto:shristidey20@gmail.com" },
   { label: "LinkedIn", value: "linkedin.com/in/your-profile", href: "https://linkedin.com/in/your-profile" },
   { label: "GitHub", value: "github.com/your-username", href: "https://github.com/your-username" },
   { label: "Instagram", value: "instagram.com/your-handle", href: "https://instagram.com/your-handle" },
